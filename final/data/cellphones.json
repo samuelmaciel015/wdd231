@@ -1,0 +1,94 @@
+{
+    "cellphones": [
+        {
+            "name": "A17",
+            "price": 999,
+            "model": "Galaxy",
+            "company": "Samsung"
+        },
+        {
+            "name": "A26 5G",
+            "price": 1815,
+            "model": "Galaxy",
+            "company": "Samsung"
+        },
+        {
+            "name": "A56 5G",
+            "price": 2259,
+            "model": "Galaxy",
+            "company": "Samsung"
+        },
+        {
+            "name": "16e - 128 GB",
+            "price": 3035.08,
+            "model": "iPhone",
+            "company": "Apple"
+        },
+        {
+            "name": "16 - 128 GB",
+            "price": 4776.67,
+            "model": "iPhone",
+            "company": "Apple"
+        },
+        {
+            "name": "17 - 256 GB",
+            "price": 5799,
+            "model": "iPhone",
+            "company": "Apple"
+        },
+        {
+            "name": "G37 5G",
+            "price": 989.10,
+            "model": "Moto",
+            "company": "Motorola"
+        },
+        {
+            "name": "G67 5G",
+            "price": 1199,
+            "model": "Moto",
+            "company": "Motorola"
+        },
+        {
+            "name": "60 Fusion 5G",
+            "price": 2199,
+            "model": "Edge",
+            "company": "Motorola"
+        },
+        {
+            "name": "14C - 128 GB",
+            "price": 1299.99,
+            "model": "Redmi",
+            "company": "Xiaomi"
+        },
+        {
+            "name": "Note 14 5G - 256 GB",
+            "price": 2575.99,
+            "model": "Redmi",
+            "company": "Xiaomi"
+        },
+        {
+            "name": "X7 Pro 5G - 512 GB",
+            "price": 4699.99,
+            "model": "POCO",
+            "company": "Xiaomi"
+        },
+        {
+            "name": "C75 - 256GB",
+            "price": 1479,
+            "model": "Realme",
+            "company": "BBK"
+        },
+        {
+            "name": "50S 5G - 256 GB",
+            "price": 1710,
+            "model": "Note",
+            "company": "Infinix"
+        },
+        {
+            "name": "Curve 2 - 256 GB",
+            "price": 2427.03,
+            "model": "Pova",
+            "company": "Tecno"
+        }
+    ]
+}
