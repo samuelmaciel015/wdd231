@@ -11,9 +11,9 @@ const displayCards = (cellphones) => {
     cellphones.forEach((cellphone) => {
         const div = document.querySelector("#flex-products");
 
-        //quadro
-        const quadro = document.createElement("div");
-        quadro.classList.add("quadro");
+        //picture
+        const picture = document.createElement("div");
+        picture.classList.add("picture");
 
         //image
         const image = document.createElement("div");
@@ -21,16 +21,17 @@ const displayCards = (cellphones) => {
 
         //h2
         const h2 = document.createElement('h2');
-        h2.textContent = cellphone.name;
+        h2.textContent = `${cellphone.company} ${cellphone.model} ${cellphone.name}`;
+        h2.classList.add("phone-name");
         
         //h3
         const h3 = document.createElement('h3');
         h3.textContent = cellphone.price;  
 
-        quadro.appendChild(image);
-        quadro.appendChild(h2);
-        quadro.appendChild(h3);
+        picture.appendChild(image);
+        picture.appendChild(h2);
+        picture.appendChild(h3);
 
-        div.appendChild(quadro);
+        div.appendChild(picture);
     });
 }
