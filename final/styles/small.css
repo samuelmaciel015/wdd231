@@ -300,6 +300,10 @@ button a {
     font-size: 18px;
 }
 
+.change-currency {
+    width: 200px;
+}
+
 /****************************ORDER PAGE****************************/
 .order-header .log {
     display: none;
