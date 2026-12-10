@@ -1,3 +1,14 @@
 @media screen and (min-width: 1082px) {
+    header {
+        padding: 0 1rem;
+    }
 
+    .hamburguer {
+        display: none;
+    }
+
+    .menu-header {
+        display: flex;
+        justify-content: space-around;
+    }
 }

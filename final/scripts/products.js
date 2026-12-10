@@ -32,7 +32,7 @@ const displayCards = (cellphones) => {
         
         //h3
         const h3 = document.createElement('h3');
-        h3.textContent = cellphone.price; 
+        h3.textContent = `$${cellphone.price}`; 
         
         
         container.appendChild(image);

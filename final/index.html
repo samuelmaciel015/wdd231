@@ -40,77 +40,77 @@
             <a class="wayfinding" href="index.html">Home</a>
             <a href="services.html">Services</a>
             <a href="products.html">Products</a>
-            <a href="subscription.html">Subscription</a>
+            <a href="order.html">Order</a>
         </nav>
 
-        <button class="log">Log In</button>
+        <button class="log"><a href="order.html">Log In</a></button>
 
         <button class="hamburguer"></button>
     </header>
 
 
     <main>
-        <div class="hero"><img src="images/banner.jpg" alt="Banner"></div>
+        <section class="hero">
+            <div class="hero-content"></div>
+        </section>
+        
 
         <section class="products-index">
             <h1>Products</h1>
 
-            <div class="flex-products">
-                <div class="picture">
-                    <div class="images"><img src="images/17.jpg" alt="" loading="lazy"></div>
-                    <h2>Lorem ipsum</h2>
-                </div>
-                
-
-                <div class="picture">
-                    <div class="images"><img src="" alt="" loading="lazy"></div>
-                    <h2>Lorem ipsum</h2>
-                </div>
-
-                <div class="picture">
-                    <div class="images"><img src="" alt="" loading="lazy"></div>
-                    <h2>Lorem ipsum</h2>
-                </div>
-            </div>
+            <div class="flex-products" id="flex-products"></div>
 
 
-            <button>See more</button>
+            <button><a href="products.html">See more</a></button>
         </section>
 
         <section class="services-index">
             <h2>Services</h2>
 
             <div class="flex-services">
-                <section class="services-card">
-                    <div class="services-card-inner">
-                        <div class="services-card-face services-card-front">
-                            <h3>Serviços de Proteção AVSEC</h3>
-                            <div class="services-image">
-                                <img src="" alt="" loading="lazy">
-                            </div>
-                        </div>
-                        <div class="services-card-face services-card-back">
-                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Molestias adipisci pariatur recusandae harum cum enim eum illo facilis, id vero tempore repellendus ratione placeat sit tempora voluptatem quibusdam asperiores facere!</p>
-                        </div>
+                <div id="open-server" class="services-card">
+                    <h3>Server Management</h3>
+                    <div class="services-image">
+                        <img src="images/server.jpg" alt="Server" loading="lazy">
                     </div>
-                </section>
-                    
-                <section class="services-card">
-                    <div class="services-card-inner">
-                        <div class="services-card-face services-card-front">
-                            <h3>Controle de Qualidade AVSEC</h3>
-                            <div class="services-image">
-                                <img src="" alt="" loading="lazy">
-                            </div>
-                        </div>
-                        <div class="services-card-face services-card-back">
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus illum exercitationem hic ea laborum ipsa obcaecati culpa nemo, tenetur autem commodi, rerum suscipit ad animi. Consequuntur soluta necessitatibus temporibus a.</p>
-                        </div>
+                </div>
+
+                <div id="open-support" class="services-card">
+                    <h3>Technical Support</h3>
+                    <div class="services-image">
+                        <img src="images/support.jpg" alt="Support" loading="lazy">
                     </div>
-                </section>
+                </div>               
             </div>
 
-            <button>See more</button>
+            <dialog id="modal-server" class="modal">
+                <div>
+                    <h4>Server Management</h4>
+                    <button id="close-server" class="modal-close" type="button">X</button>
+                </div>
+                <ul>
+                    <li>- Network installation and configuration.</li>
+                    <li>- Wi-Fi installation and optimization.</li>
+                    <li>- Router and switch configuration.</li>
+                    <li>- Network troubleshooting.</li>
+                    <li>- Structured cabling.</li>
+                </ul>
+            </dialog>
+            <dialog id="modal-support" class="modal">
+                <div>
+                    <h4>Technical Support</h4>
+                    <button id="close-support" class="modal-close" type="button">X</button>
+                </div>
+                <ul>
+                    <li>- Computer troubleshooting and repair.</li>
+                    <li>- Windows and Linux installation.</li>
+                    <li>- Software installation and configuration.</li>
+                    <li>- Hardware upgrades and replacement.</li>
+                    <li>- Remote and on-site technical support.</li>
+                </ul>
+            </dialog> 
+
+            <button><a href="services.html">See more</a></button>
         </section>
     </main>
     
@@ -122,13 +122,14 @@
                 <a href="index.html">Home</a>
                 <a href="services.html">Services</a>
                 <a href="products.html">Products</a>
+                <a href="order.html">Order</a>
             </nav>
         </div>
 
         <div class="social">
-            <a href="www.linkedin.com/in/samuel-maciel-908935344" target="_blank"><img src="images/linkedin.svg" alt="LinkedIn"></a>
-            <a href="https://github.com/samuelmaciel015" target="_blank"><img src="images/github.svg" alt="GitHub"></a>
-            <a href="https://x.com/?lang=pt" target="_blank"><img src="images/twitter-x.svg" alt="Twitter-X"></a>
+            <a href="www.linkedin.com/in/samuel-maciel-908935344" target="_blank"><img src="images/linkedin.svg" alt="LinkedIn" loading="lazy"></a>
+            <a href="https://github.com/samuelmaciel015" target="_blank"><img src="images/github.svg" alt="GitHub" loading="lazy"></a>
+            <a href="https://x.com/?lang=pt" target="_blank"><img src="images/twitter-x.svg" alt="Twitter-X" loading="lazy"></a>
         </div>
         
         <p>&copy;<span id="currentYear"></span> Samuel Amorim Maciel. All rights reserved</p>
