@@ -4,91 +4,106 @@
             "name": "A17",
             "price": 999,
             "model": "Galaxy",
-            "company": "Samsung"
+            "company": "Samsung",
+            "image": "a17.jpg"
         },
         {
             "name": "A26",
             "price": 1815,
             "model": "Galaxy",
-            "company": "Samsung"
+            "company": "Samsung",
+            "image": "a26.jpg"
         },
         {
             "name": "A56",
             "price": 2259,
             "model": "Galaxy",
-            "company": "Samsung"
+            "company": "Samsung",
+            "image": "a56.jpg"
         },
         {
             "name": "16e",
             "price": 3035.08,
             "model": "iPhone",
-            "company": "Apple"
+            "company": "Apple",
+            "image": "16e.jpg"
         },
         {
             "name": "16",
             "price": 4776.67,
             "model": "iPhone",
-            "company": "Apple"
+            "company": "Apple",
+            "image": "16.jpg"
         },
         {
             "name": "17",
             "price": 5799,
             "model": "iPhone",
-            "company": "Apple"
+            "company": "Apple",
+            "image": "17.jpg"
         },
         {
             "name": "G37",
             "price": 989.10,
             "model": "Moto",
-            "company": "Motorola"
+            "company": "Motorola",
+            "image": "g37.jpg"
         },
         {
             "name": "G67",
             "price": 1199,
             "model": "Moto",
-            "company": "Motorola"
+            "company": "Motorola",
+            "image": "g67.jpg"
         },
         {
             "name": "60 Fusion",
             "price": 2199,
             "model": "Edge",
-            "company": "Motorola"
+            "company": "Motorola",
+            "image": "fusion.jpg"
         },
         {
             "name": "14C",
             "price": 1299.99,
             "model": "Redmi",
-            "company": "Xiaomi"
+            "company": "Xiaomi",
+            "image": "14c.jpg"
         },
         {
             "name": "Note 14",
             "price": 2575.99,
             "model": "Redmi",
-            "company": "Xiaomi"
+            "company": "Xiaomi",
+            "image": "note14.jpg"
         },
         {
             "name": "X7 Pro",
             "price": 4699.99,
             "model": "POCO",
-            "company": "Xiaomi"
+            "company": "Xiaomi",
+            "image": "x7pro.jpg"
         },
         {
             "name": "C75",
             "price": 1479,
             "model": "Realme",
-            "company": "BBK"
+            "company": "BBK",
+            "image": "c75.jpg"
         },
         {
             "name": "50S",
             "price": 1710,
             "model": "Note",
-            "company": "Infinix"
+            "company": "Infinix",
+            "image": "50s.jpg"
         },
         {
             "name": "Curve 2",
             "price": 2427.03,
             "model": "Pova",
-            "company": "Tecno"
+            "company": "Tecno",
+            "image": "curve2.jpg"
         }
     ]
 }

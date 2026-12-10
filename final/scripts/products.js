@@ -15,9 +15,15 @@ const displayCards = (cellphones) => {
         const picture = document.createElement("div");
         picture.classList.add("picture");
 
+        //image container
+        const container = document.createElement("div");
+        container.classList.add("images");
+
         //image
-        const image = document.createElement("div");
-        image.classList.add("images");
+        const image = document.createElement("img");
+        image.setAttribute("src", `images/${cellphone.image}`);
+        image.setAttribute("alt", `${cellphone.company} ${cellphone.model} ${cellphone.name}`);
+        image.setAttribute("loading", 'lazy');
 
         //h2
         const h2 = document.createElement('h2');
@@ -26,9 +32,12 @@ const displayCards = (cellphones) => {
         
         //h3
         const h3 = document.createElement('h3');
-        h3.textContent = cellphone.price;  
+        h3.textContent = cellphone.price; 
+        
+        
+        container.appendChild(image);
 
-        picture.appendChild(image);
+        picture.appendChild(container);
         picture.appendChild(h2);
         picture.appendChild(h3);
 
