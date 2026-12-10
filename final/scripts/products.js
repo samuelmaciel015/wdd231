@@ -7,7 +7,7 @@ async function getData() {
         const data = await response.json();
         displayCards(data.cellphones);
     } catch (error) {
-        console.error("Erro ao carregar celulares:", error);
+        console.error("Error type:", error);
     }
 }
 
@@ -16,13 +16,13 @@ async function convertPrice() {
         const response = await fetch('https://api.frankfurter.dev/v2/rate/BRL/USD');
 
         if (!response.ok) {
-            throw new Error("Erro ao buscar cotação.");
+            throw new Error("Error finding rate");
         }
 
         const data = await response.json();
         exchangeRate = data.rate;
     } catch (error) {
-        console.error("Erro na conversão:", error);
+        console.error("Error in conversion:", error);
     }
 }
 
@@ -82,7 +82,7 @@ document.querySelector("#change-currency").addEventListener("click", async () =>
         currentCurrency = "USD";
     }
 
-    document.querySelector("#change-currency").textContent = currentCurrency === "USD" ? "Mostrar preços em US$" : "Mostrar preços em R$";
+    document.querySelector("#change-currency").textContent = currentCurrency === "USD" ? "Show prices in R$" : "Show prices in US$";
 
     getData();
 });
